@@ -105,6 +105,22 @@ https://blog.alphajinsei.com/posts/2026-11-23-machines-of-loving-grace/
 
 これは。。anthropicの今後の思惑として、「第三者機関」、つまり、「政府お抱えの、業界のモデルを評価・監査する側」にも今後入り込んでいきたいと思っている、ということか。。
 
+アレックスカープも「anthropicは無限の賠償責任を負うことはできないから最終的には政府に抱き込まれたいと思っているはずだ。そうなると株価は暴落、全員カモだ」と言っている。　
+
+- 意訳: ヤツらの狙いは国有化。IP独占して賠償免責で逃げること Palantir CEOアレックス・カープ
+  https://www.youtube.com/watch?v=fjsrGP5d7y4&t=630s
+
+
+
+やはりアンソロピック株は適当なところで利確してパランティアに入れるのが正解なのか。。ピーターティールも自社株買いしてるしなあ・・・
+
+- ピーター・ティール、パランティア株を約189億1000万分を購入する。底はここか？
+  https://www.businessinsider.jp/article/2611-news-peter-thiel-takes-122m-of-palantir-off-the-market/
+
+
+
+でも、アンソロピックの立場からすると、中国との覇権争いが自らの手にかかっている、と本気で思うと、こういう動きをせざるをえないよな。　一方でパランティアはモデルを自分で作っていないから言いたい放題だけれども。
+
 
 
 # We Must Pace the Frontier (2026/9)
@@ -167,5 +183,5 @@ https://blog.alphajinsei.com/posts/2026-11-23-machines-of-loving-grace/
   - [white house accord on super intelligence](https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence)
   - [Trump and AI Tech Executives Speak to Reporters After Meeting](https://www.youtube.com/watch?v=FUb47LGZqcs)
 - 余談だが、、この会はゲストが豪華すぎでアベンジャーズみたいで面白い。スンダー・ピチャイ、ダリオ・アモデイ、マーク・ザッカーバーグ、イーロン・マスク、ジェンスン・ファン、、すごいメンバーだ
-- これはトランプのすごくいい仕事だと思う。これはアメリカのリーダーの仕事だなと。これを集めるのもすごいし、「世界最高の頭脳たちが互いに監視しあってるんだから大丈夫だ」と言い切って具体的な包括的規制に踏み切らずに開発を継続してよい太鼓判を政府から出す、という動きもすごい。
+- これはトランプのすごくいい仕事だと思う。これはアメリカのリーダーの仕事だなと。これを集めるのもすごいし、「世界最高の頭脳たちが互いに監視しあってるんだから大丈夫だ」と言い切って具体的な包括的規制に踏み切らずに開発を継続してよい太鼓判を政府から出す、という動きもすごい。先のジェンスンファン復帰に介入した話もそうだが、米中のAI開発の覇権争いを本気で勝ちに行こうとしているリーダーの動きだ。
 
