@@ -6,7 +6,7 @@ tags: [AI, LLM, 政治, 経済, 思想]
 
 # はじめに
 
-Anthropic社のCEOである、Dario Amodei氏が、自身のサイト (https://darioamodei.com/) で、自信の考えを表明している。非常に面白い内容だったので、読んでいて思ったことをメモしていく。
+Anthropic社のCEOである、Dario Amodei氏が、自身のサイト (https://darioamodei.com/) で、自身の考えを表明している。非常に面白い内容だったので、読んでいて思ったことをメモしていく。
 
 以下を読んだのだが、この記事では★の`The Adolescence of Technology`について書く。
 
@@ -51,7 +51,7 @@ AIのスケーリング則に沿って、モデルサイズとデータサイズ
 
 ①自律性リスク に対応する記載。
 
-タイトルは、映画：21世紀宇宙の旅 に登場する、宇宙船に搭載されたAIの発言 [“I’m sorry, Dave. I’m afraid I can’t do that.”](https://hedgehognote.com/2024/11/16/im-sorry-dave-im-afraid-i-cant-do-that/) から。AIが人間にあだなすことの比喩で、最近のAI用語で言うmisalignmentのことを意図していると思われる。
+タイトルは、映画：2001年宇宙の旅 に登場する、宇宙船に搭載されたAIの発言 [“I’m sorry, Dave. I’m afraid I can’t do that.”](https://hedgehognote.com/2024/11/16/im-sorry-dave-im-afraid-i-cant-do-that/) から。AIが人間にあだなすことの比喩で、最近のAI用語で言うmisalignmentのことを意図していると思われる。
 
 
 > One of the most important hidden assumptions, and a place where what we see in practice has diverged from the simple theoretical model, is the implicit assumption that AI models are necessarily monomaniacally focused on a single, coherent, narrow goal, and that they pursue that goal in a clean, consequentialist manner. In fact, our researchers have found that AI models are vastly more psychologically complex, as our work on [introspection](https://www.anthropic.com/research/introspection) or [personas](https://www.anthropic.com/research/persona-vectors) shows. Models inherit a vast range of *humanlike* motivations or “personas” from pre-training (when they are trained on a large volume of human work). Post-training is believed to *select* one or more of these personas more so than it focuses the model on a *de novo* goal, and can also teach the model *how* (via what process) it should carry out its tasks, rather than necessarily leaving it to derive means (i.e., power seeking) purely from ends.[12](https://darioamodei.com/essay/the-adolescence-of-technology#fn:12)

@@ -6,7 +6,7 @@ tags: [AI, LLM, 生物学, 神経科学, 歴史, 思想]
 
 # はじめに
 
-Anthropic社のCEOである、Dario Amodei氏が、自身のサイト (https://darioamodei.com/) で、自信の考えを表明している。非常に面白い内容だったので、読んでいて思ったことをメモしていく。
+Anthropic社のCEOである、Dario Amodei氏が、自身のサイト (https://darioamodei.com/) で、自身の考えを表明している。非常に面白い内容だったので、読んでいて思ったことをメモしていく。
 
 以下を読んだのだが、この記事では★の`Machines of Loving Grace`について書く。（ただ他のエントリで取り上げられている内容も一部入ってしまっているかも）
 
