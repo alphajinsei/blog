@@ -40,7 +40,7 @@ https://blog.alphajinsei.com ― 自分の手で書いた文章を置くブロ�
 
 ## タグの色（分野）
 
-タグと分野の対応は [src/lib/tags.ts](src/lib/tags.ts) の `TAG_DOMAIN` に書く。書いていないタグは「その他」（灰色）になる。分野は AI／システム／数理／社会（仮）。
+タグと分野の対応は [src/lib/tags.ts](src/lib/tags.ts) の `TAG_DOMAIN` に書く。書いていないタグは「その他」（灰色）になる。分野は AI／システム／数理／生物／歴史・思想。
 
 ## ページ
 
