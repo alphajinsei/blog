@@ -34,6 +34,7 @@ const TAG_DOMAIN: Record<string, Domain> = {
   部品化: 'sys',
   テスト: 'sys',
   CLI: 'sys',
+  セキュリティ: 'sys',
   数学: 'math',
   物理: 'math',
   暗号: 'math',
