@@ -18,11 +18,8 @@ Anthropic社のCEOである、Dario Amodei氏が、自身のサイト (https://d
 - Short posts
 
   - [We Must Pace the Frontier](https://darioamodei.com/post/we-must-pace-the-frontier)
-
   - [Policy on the AI Exponential](https://darioamodei.com/post/policy-on-the-ai-exponential)
-
   - [The Urgency of Interpretability](https://darioamodei.com/post/the-urgency-of-interpretability)
-
   - [On DeepSeek and Export Controls](https://darioamodei.com/post/on-deepseek-and-export-controls)
 
 
@@ -47,7 +44,7 @@ AIのスケーリング則に沿って、モデルサイズとデータサイズ
 
 
 
-## 1. I**’**m sorry, Dave
+## 1. I’m sorry, Dave
 
 ①自律性リスク に対応する記載。
 
