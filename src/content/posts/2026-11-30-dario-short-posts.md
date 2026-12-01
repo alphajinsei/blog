@@ -159,7 +159,10 @@ https://blog.alphajinsei.com/posts/2026-11-23-machines-of-loving-grace/
 - 今後以下のようになってしまうのではないかと恐れている。
   - 広くインターネット世界を繋いでいた、world wide web 的な思想は、AIを悪用したハッカーによるサイバー攻撃 によってすたれてしまい、閉域網を中心とした世界観に逆戻りする。閉域の中に閉じこもってサービスを活用し、閉域の外に出るときは十分に警戒する。
   - 「地上はウイルスの蔓延する魔界になってしまい、人々は各々の地下コロニーを作って暮らすようになった。地上に出るときは防護服を着て移動しないといけない」的なディストピアを想像してしまう。
-    - [DEATH STRANDING](https://www.playstation.com/ja-jp/games/death-stranding/?srsltid=AY6E962jH5ESYLvpS8mzPWq7KWumDJeKsCIP0eUGC_q2VUEVaF8ETbyV)みたいな感じだな・・
+    - [DEATH STRANDING](https://www.playstation.com/ja-jp/games/death-stranding/?srsltid=AY6E962jH5ESYLvpS8mzPWq7KWumDJeKsCIP0eUGC_q2VUEVaF8ETbyV)みたいな感じだな・・ポーターに感謝
+- なんなら「AI botが跋扈する世界」もありそうだ。つまり、自己複製することを刷り込まれた小さなローカルLLMが世に放たれる。これは、ハードの性能が上がるか、モデルが小さくなるか、モデルが賢くなるか、だが、主に後者の２つが達成されると実現できてしまう（のできっとだれかがやるだろう）。文字通りウイルスだ。これも、起こるかも、ではなく、時間の問題だろう。
+  - [AI models may be capable of self-replicating without access to a datacenter \\ Anthropic](https://www.anthropic.com/research/self-replicating-ai)
+  - [【ゆる考察】人類は野良AIとどう向き合うべき？ / 自己複製するローカルLLM「AIワーム」とは / 実現の条件は？ / 来年にも実現する中、人類にできる対策は？ - YouTube](https://www.youtube.com/watch?v=KTvZcljWzaM&t=19s)
 
 
 
