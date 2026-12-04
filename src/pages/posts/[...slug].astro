@@ -32,6 +32,12 @@ const rel = related(post, all);
     </div>
 
     <footer class="post-after">
+      {post.data.dialogues.length > 0 && (
+        <nav class="related" aria-label="この記事の元になった Claude との対話">
+          <h2 class="section-label">この記事の元になった Claude との対話</h2>
+          {post.data.dialogues.map((d) => <a href={d.url}>{d.title}</a>)}
+        </nav>
+      )}
       {rel.length > 0 && (
         <nav class="related" aria-label="関連する記事">
           <h2 class="section-label">関連する記事</h2>

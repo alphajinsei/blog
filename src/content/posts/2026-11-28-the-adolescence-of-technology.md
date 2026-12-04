@@ -2,6 +2,9 @@
 title: dario amodei のエッセイを読む②(the-adolescence-of-technology)
 date: 2026-11-28
 tags: [AI, LLM, 政治, 経済, 思想]
+dialogues:
+  - title: "資源の呪いから「知能の呪い」を考える — そして不満はどこから来て、どこへ向かうのか"
+    url: https://dia-logos.alphajinsei.com/posts/2026-11-30-resource-curse-to-intelligence-curse/
 ---
 
 # はじめに
@@ -152,8 +155,5 @@ https://intelligence-curse.ai/defining/
   - AGIが登場した国家では、国家(あるいは富裕層)の目線からすると、国民の生産性を増やす方向に投資するよりも、同じく資本で買収可能なAGIに対して投資をした方が、同じコストでより高いパフォーマンスがえられるため、国民の生産性を上げる方向へのインセンティブがなくなる
   - 国民側から見ても、労働力・生産性がAGIに代替されるため、国民側から国家に対する交渉のカードを失う
   - 結果、貧富の偏りが硬直化する。
-
-
-
 
 

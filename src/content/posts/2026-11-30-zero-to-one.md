@@ -2,6 +2,9 @@
 title: ゼロ・トゥ・ワン　君はゼロから何を生み出せるか(ピーター・ティール) を読む
 date: 2026-11-30
 tags: [AI, 思想, 政治, 経済]
+dialogues:
+  - title: "ピーター・ティールの反キリスト論とは何か — 安全を掲げて未来を管理しようとする権力への警告"
+    url: https://dia-logos.alphajinsei.com/posts/2026-12-01-thiel-antichrist/
 ---
 
 # はじめに

@@ -14,6 +14,8 @@ const posts = defineCollection({
     tags: z.array(z.string()).default([]),
     // SNS のカードと RSS に出す説明（任意）。省くと本文の冒頭から自動で取る。
     description: z.string().optional(),
+    // この記事の元になった Claude との対話（任意。dia-logos の記事）。本文の下に「関連する記事」と同じ形で出る。
+    dialogues: z.array(z.object({ title: z.string(), url: z.string().url() })).default([]),
   }),
 });
 

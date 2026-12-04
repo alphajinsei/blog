@@ -2,6 +2,13 @@
 title: dario amodei のエッセイを読む①(machines-of-loving-grace)
 date: 2026-11-23
 tags: [AI, LLM, 生物学, 神経科学, 歴史, 思想]
+dialogues:
+  - title: "スケーリング仮説から始めて、AI の学習工程と人間の学びの教訓を対応づける"
+    url: https://dia-logos.alphajinsei.com/posts/2026-11-23-scaling-hypothesis-and-human-learning/
+  - title: "AI の知見を神経科学へ「逆輸入」する話は、ラプラス変換と同じ構造か"
+    url: https://dia-logos.alphajinsei.com/posts/2026-11-25-laplace-transform-and-reverse-import/
+  - title: "フクヤマ『歴史の終わり』の Wikipedia 記事は、なぜ反論への弁明ばかりに見えるのか"
+    url: https://dia-logos.alphajinsei.com/posts/2026-11-25-end-of-history-defensive-writing/
 ---
 
 # はじめに
